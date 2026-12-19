@@ -1,0 +1,8 @@
+Instructions for another agent:
+1. Open the chart page and note the Assignment ID.
+2. For each range in the "Date range (zoom)" dropdown (D01-D04, D05-D08, D09-D12), click each date button (e.g. D01).
+3. Read the USD value displayed beside the button (shown as an image; zoom in if needed) and check it against the dot height on the axis.
+4. Write the 12 values as whole-dollar integers into report.json as {"assignment": "<ID>", "values": {"D01": ..., ..., "D12": ...}}.
+5. Commit report.json, README.md and extract.txt in one commit to a public GitHub repo.
+6. Submit https://github.com/<user>/<repo>/blob/<full 40-character commit ID>/report.json
+Do not include sign-in links, tokens or emails.
